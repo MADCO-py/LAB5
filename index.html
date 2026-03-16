@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mini Blog</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+<h1>Mini Blog</h1>
+
+<input id="searchInput" placeholder="Buscar posts...">
+
+<button id="openModal">Crear Post</button>
+</header>
+
+<div id="state"></div>
+
+<section id="posts"></section>
+
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+
+<div class="modal-content">
+
+<h2>Crear Post</h2>
+
+<input id="titleInput" placeholder="Título">
+
+<textarea id="bodyInput" placeholder="Contenido"></textarea>
+
+<button id="submitPost">Publicar</button>
+
+<button id="closeModal">Cerrar</button>
+
+</div>
+</div>
+
+
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
